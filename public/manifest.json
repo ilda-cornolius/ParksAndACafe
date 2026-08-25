@@ -1,0 +1,16 @@
+{
+  "name": "Parks & Cafe",
+  "short_name": "Parks & Cafe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#16a34a",
+  "description": "Tap Park or Cafe while you drive or walk. We geo-scan the nearest place and save it to Google Maps.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
